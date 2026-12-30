@@ -333,7 +333,7 @@ ld_throughput_asm_impl16(reg, op) /* 16*16 = 256 */ \
 : "=r"(time) \
 : "r"(c_p_rdtime) \
 : "memory", \
-"s0","s1", \
+"s0","s1","x16","x17", \
 #reg "16",#reg "17",#reg "18",#reg "19",#reg "20",#reg "21",#reg "22",#reg "23",\
 #reg "24",#reg "25",#reg "26",#reg "27",#reg "28",#reg "29",#reg "30",#reg "31");\
 return time / 256.0;\
@@ -519,7 +519,7 @@ op2_ld_issue_check_asm_impl16(reg1, op1, reg2, op2) /* 16*16 = 256 */ \
 : "=r"(time) \
 : "r"(c_p_rdtime) \
 : "memory", \
-"s0","s1", \
+"s0","s1","x16","x17", \
 #reg1 "16",#reg1 "17",#reg1 "18",#reg1 "19",#reg1 "20",#reg1 "21",#reg1 "22",#reg1 "23",\
 #reg1 "24",#reg1 "25",#reg1 "26",#reg1 "27",#reg1 "28",#reg1 "29",#reg1 "30",#reg1 "31",\
 #reg2 "16",#reg2 "17",#reg2 "18",#reg2 "19",#reg2 "20",#reg2 "21",#reg2 "22",#reg2 "23",\
@@ -564,7 +564,7 @@ op3_ld_issue_check_asm_impl16(reg1, op1, reg2, op2) /* 16*16 = 256 */ \
 : "=r"(time) \
 : "r"(c_p_rdtime) \
 : "memory", \
-"s0","s1", \
+"s0","s1","x16","x17", \
 #reg1 "16",#reg1 "17",#reg1 "18",#reg1 "19",#reg1 "20",#reg1 "21",#reg1 "22",#reg1 "23",\
 #reg1 "24",#reg1 "25",#reg1 "26",#reg1 "27",#reg1 "28",#reg1 "29",#reg1 "30",#reg1 "31",\
 #reg2 "16",#reg2 "17",#reg2 "18",#reg2 "19",#reg2 "20",#reg2 "21",#reg2 "22",#reg2 "23",\
